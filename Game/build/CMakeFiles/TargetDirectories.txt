@@ -1,0 +1,3 @@
+E:/download/Game123/Game/build/CMakeFiles/BattleCitySFML.dir
+E:/download/Game123/Game/build/CMakeFiles/edit_cache.dir
+E:/download/Game123/Game/build/CMakeFiles/rebuild_cache.dir
